@@ -1,9 +1,12 @@
-## Hi there 👋
+## Hi, I'm Taya!
+
+🔭 Data Scientist sharing my journey and learnings. <br/>
+🎓Studied Software Engineering (majoring in Data Science) at the University of Canberra, Australia. <br/>
+🌱Currently specialising in Data Analytics, Machine Learning and Cloud.
+
 
 <!--
 **TGBP88/TGBP88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
